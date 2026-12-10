@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FuelStop</string>
+    <string name="tracking_channel_name">Direction tracking</string>
+    <string name="tracking_notification_text">Keeping your direction up to date</string>
+    <string name="tracking_stopped_channel_name">Tracking stopped</string>
+    <string name="tracking_stopped_title">Direction tracking paused</string>
+    <string name="tracking_stopped_text">You haven\'t moved for a minute, so FuelStop stopped tracking your direction. Open the app to start again.</string>
+</resources>
